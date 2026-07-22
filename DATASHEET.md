@@ -96,9 +96,8 @@ For Stage-I reconstruction, the experiment loader performs an ordered
 
 ## Maintenance
 
-Release assets are immutable for a published version. Corrections or additions
-will be published under a new semantic version with updated manifests and
-checksums.
+Dataset archives are stored under `data/`. Corrections or additions will be
+recorded in Git history with updated manifests and checksums.
 
 ## License
 

@@ -7,18 +7,16 @@ detection and second-stage dynamometer-card fault diagnosis.
 
 用于 Timer-XL 重构式异常检测及二阶段示功图故障诊断的训练与测试数据。
 
-## Current release
+## Dataset packages
 
-Version: [`v1.0.0`](https://github.com/zoujiezhen71-spec/Dynamometer-Dataset/releases/tag/v1.0.0)
-
-| Release asset | Experimental role | Composition | Uncompressed size |
+| Repository archive | Experimental role | Composition | Uncompressed size |
 |---|---|---:|---:|
-| `dynamometer-stage1-normal-v1.0.0.zip` | Stage-I Timer-XL training, validation, and testing | 10,500 normal cards | 132.35 MiB |
-| `dynamometer-stage2-gan-split-v1.0.0.zip` | Stage-II classifier training and testing | 3,500 train + 1,500 test cards | 37.85 MiB |
-| `dynamometer-ablation-sample-all-v1.0.0.zip` | Threshold fitting, ablations, and method comparison | 999 normal + 5,000 fault cards | 43.41 MiB |
-| `dynamometer-cross-well-v1.0.0.zip` | Cross-well generalization evaluation | 1,727 cards | 12.23 MiB |
+| [`data/stage1-normal.zip`](data/stage1-normal.zip) | Stage-I Timer-XL training, validation, and testing | 10,500 normal cards | 132.35 MiB |
+| [`data/stage2-gan-split.zip`](data/stage2-gan-split.zip) | Stage-II classifier training and testing | 3,500 train + 1,500 test cards | 37.85 MiB |
+| [`data/ablation-sample-all.zip`](data/ablation-sample-all.zip) | Threshold fitting, ablations, and method comparison | 999 normal + 5,000 fault cards | 43.41 MiB |
+| [`data/cross-well.zip`](data/cross-well.zip) | Cross-well generalization evaluation | 1,727 cards | 12.23 MiB |
 
-The release assets contain the exact CSV files used by the corresponding
+The repository archives contain the exact CSV files used by the corresponding
 experimental pipelines. `manifest.csv` records every file's row count, card
 count, byte size, and SHA-256 checksum.
 
@@ -62,11 +60,13 @@ reorders the channels to `[DL, GL, WY, ZH]`; reconstruction loss is computed on
 
 ## Download
 
-Download the ZIP archives from the
-[`v1.0.0` release page](https://github.com/zoujiezhen71-spec/Dynamometer-Dataset/releases/tag/v1.0.0).
-Use `SHA256SUMS.txt` to verify the downloaded archives. After extraction,
-`manifest.csv` provides the expected path, size, row count, card count, schema,
-and SHA-256 hash for every CSV file.
+Open the [`data/` directory](data/) and select a ZIP archive. On the file page,
+use the download button to save it. To download everything, use GitHub's
+`Code` > `Download ZIP` option on the repository page.
+
+Use `SHA256SUMS.txt` to verify the archives. After extraction, `manifest.csv`
+provides the expected path, size, row count, card count, schema, and SHA-256 hash
+for every CSV file.
 
 ## Reproducibility mapping
 
@@ -78,7 +78,7 @@ and SHA-256 hash for every CSV file.
 - External well evaluation uses `cross_well`.
 
 This repository distributes dataset documentation, manifests, checksums, and
-release archives only. It does not contain model, training, evaluation, download,
+data archives only. It does not contain model, training, evaluation, download,
 or verification source code.
 
 ## Documentation
