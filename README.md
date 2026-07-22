@@ -62,25 +62,11 @@ reorders the channels to `[DL, GL, WY, ZH]`; reconstruction loss is computed on
 
 ## Download
 
-Download all release assets and verify their archive checksums:
-
-```bash
-python scripts/download_dataset.py --output-dir release-data
-```
-
-Or download a single package:
-
-```bash
-python scripts/download_dataset.py \
-  --asset dynamometer-stage1-normal-v1.0.0.zip \
-  --output-dir release-data
-```
-
-After extracting the archives into `dataset/`, verify every CSV:
-
-```bash
-python scripts/verify_dataset.py --dataset-root dataset
-```
+Download the ZIP archives from the
+[`v1.0.0` release page](https://github.com/zoujiezhen71-spec/Dynamometer-Dataset/releases/tag/v1.0.0).
+Use `SHA256SUMS.txt` to verify the downloaded archives. After extraction,
+`manifest.csv` provides the expected path, size, row count, card count, schema,
+and SHA-256 hash for every CSV file.
 
 ## Reproducibility mapping
 
@@ -91,8 +77,9 @@ python scripts/verify_dataset.py --dataset-root dataset
 - Component and masking ablations use `ablation_sample_all`.
 - External well evaluation uses `cross_well`.
 
-This repository distributes data and lightweight download/verification
-utilities only.
+This repository distributes dataset documentation, manifests, checksums, and
+release archives only. It does not contain model, training, evaluation, download,
+or verification source code.
 
 ## Documentation
 
