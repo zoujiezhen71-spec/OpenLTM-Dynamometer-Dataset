@@ -1,0 +1,4 @@
+031a30bb5a7641081df70e70ff8050fe44abcd3f7c05a6cf5b534815d111177c  openltm-ablation-sample-all-v1.0.0.zip
+ef6bb59fbe60a0b44d099597e1d8c34e9ed8caa10ac2f297d84ebca0aa3a4fad  openltm-cross-well-v1.0.0.zip
+d01bdd37ebe1d46d90ada42d93e85f105019b6e885cd21208099dc25bbf08c4d  openltm-stage1-normal-v1.0.0.zip
+2410f0d7f918193273a53cd2539171bce6ca336fc22d86152eb45dbcea5a6c87  openltm-stage2-gan-split-v1.0.0.zip
