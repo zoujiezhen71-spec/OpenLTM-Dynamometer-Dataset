@@ -2,7 +2,7 @@
 
 ## Dataset summary
 
-The OpenLTM Dynamometer Card Dataset packages the data used in a Timer-XL
+The Dynamometer Card Dataset packages the data used in a Timer-XL
 pipeline for normal-pattern reconstruction, anomaly detection, fault
 classification, ablation studies, and cross-well evaluation.
 
@@ -80,7 +80,7 @@ Use the provided Stage-II `train/` and `test/` directories as fixed splits.
 Do not recombine and randomly resplit them when comparing with the reported
 classification results.
 
-For Stage-I reconstruction, the source OpenLTM loader performs an ordered
+For Stage-I reconstruction, the experiment loader performs an ordered
 70%/10%/20% train/validation/test split on the normal CSV.
 
 ## Limitations

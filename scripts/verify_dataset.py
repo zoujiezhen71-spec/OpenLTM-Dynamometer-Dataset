@@ -66,7 +66,7 @@ def verify_entry(root: Path, entry: ManifestEntry) -> None:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Verify extracted OpenLTM dataset files.")
+    parser = argparse.ArgumentParser(description="Verify extracted dynamometer dataset files.")
     parser.add_argument("--dataset-root", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, default=Path("manifest.csv"))
     return parser.parse_args()

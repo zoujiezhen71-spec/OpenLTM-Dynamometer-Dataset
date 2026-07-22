@@ -6,13 +6,13 @@ import urllib.request
 from pathlib import Path
 
 
-REPOSITORY = "zoujiezhen71-spec/OpenLTM-Dynamometer-Dataset"
+REPOSITORY = "zoujiezhen71-spec/Dynamometer-Dataset"
 VERSION = "v1.0.0"
 ASSETS = (
-    "openltm-stage1-normal-v1.0.0.zip",
-    "openltm-stage2-gan-split-v1.0.0.zip",
-    "openltm-ablation-sample-all-v1.0.0.zip",
-    "openltm-cross-well-v1.0.0.zip",
+    "dynamometer-stage1-normal-v1.0.0.zip",
+    "dynamometer-stage2-gan-split-v1.0.0.zip",
+    "dynamometer-ablation-sample-all-v1.0.0.zip",
+    "dynamometer-cross-well-v1.0.0.zip",
 )
 CHECKSUM_FILE = "SHA256SUMS.txt"
 
@@ -51,7 +51,7 @@ def verify(path: Path, expected: str) -> None:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Download the OpenLTM dataset release.")
+    parser = argparse.ArgumentParser(description="Download the dynamometer dataset release.")
     parser.add_argument("--output-dir", type=Path, default=Path("release-data"))
     parser.add_argument("--asset", choices=("all", *ASSETS), default="all")
     return parser.parse_args()

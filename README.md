@@ -9,14 +9,14 @@ detection and second-stage dynamometer-card fault diagnosis.
 
 ## Current release
 
-Version: [`v1.0.0`](https://github.com/zoujiezhen71-spec/OpenLTM-Dynamometer-Dataset/releases/tag/v1.0.0)
+Version: [`v1.0.0`](https://github.com/zoujiezhen71-spec/Dynamometer-Dataset/releases/tag/v1.0.0)
 
 | Release asset | Experimental role | Composition | Uncompressed size |
 |---|---|---:|---:|
-| `openltm-stage1-normal-v1.0.0.zip` | Stage-I Timer-XL training, validation, and testing | 10,500 normal cards | 132.35 MiB |
-| `openltm-stage2-gan-split-v1.0.0.zip` | Stage-II classifier training and testing | 3,500 train + 1,500 test cards | 37.85 MiB |
-| `openltm-ablation-sample-all-v1.0.0.zip` | Threshold fitting, ablations, and method comparison | 999 normal + 5,000 fault cards | 43.41 MiB |
-| `openltm-cross-well-v1.0.0.zip` | Cross-well generalization evaluation | 1,727 cards | 12.23 MiB |
+| `dynamometer-stage1-normal-v1.0.0.zip` | Stage-I Timer-XL training, validation, and testing | 10,500 normal cards | 132.35 MiB |
+| `dynamometer-stage2-gan-split-v1.0.0.zip` | Stage-II classifier training and testing | 3,500 train + 1,500 test cards | 37.85 MiB |
+| `dynamometer-ablation-sample-all-v1.0.0.zip` | Threshold fitting, ablations, and method comparison | 999 normal + 5,000 fault cards | 43.41 MiB |
+| `dynamometer-cross-well-v1.0.0.zip` | Cross-well generalization evaluation | 1,727 cards | 12.23 MiB |
 
 The release assets contain the exact CSV files used by the corresponding
 experimental pipelines. `manifest.csv` records every file's row count, card
@@ -56,7 +56,7 @@ Every model-ready CSV contains four numeric columns in this stored order:
 | `GL` | power (功率) |
 | `ZH` | load (载荷) |
 
-One dynamometer card consists of 200 consecutive rows. The OpenLTM data loader
+One dynamometer card consists of 200 consecutive rows. The experiment data loader
 reorders the channels to `[DL, GL, WY, ZH]`; reconstruction loss is computed on
 `WY` and `ZH`, while `DL` and `GL` are covariates.
 
@@ -72,7 +72,7 @@ Or download a single package:
 
 ```bash
 python scripts/download_dataset.py \
-  --asset openltm-stage1-normal-v1.0.0.zip \
+  --asset dynamometer-stage1-normal-v1.0.0.zip \
   --output-dir release-data
 ```
 
@@ -91,9 +91,8 @@ python scripts/verify_dataset.py --dataset-root dataset
 - Component and masking ablations use `ablation_sample_all`.
 - External well evaluation uses `cross_well`.
 
-The model code is based on
-[OpenLTM](https://github.com/thuml/OpenLTM). This repository distributes data
-and lightweight download/verification utilities only.
+This repository distributes data and lightweight download/verification
+utilities only.
 
 ## Documentation
 
